@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="stylesheet" href="edicao.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <div class="cabecalho">
+        <h1 class="titulo">Crie e compartilhe seu evento.</h1>
+        <small class="textinho">O primeiro passo, é preencher esseformulário de inscrição.</small>
+    </div>
+    <div class="formulario">
+        <form>
+            <h2>Informações do evento</h2>
+            <hr>
+            <small class="label">Título do evento</small>
+            <small class="parenteses">(mínimo de 8 caracteres)</small>
+            <input class="caixa" type="text">
+            <small class="label">Link do evento</small>
+            <small class="parenteses">(comece com https//)</small>
+            <input class="caixa" type="text">
+            <small class="label">Whatzapp para contato</small>
+            <small class="parenteses">(somente números)</small>
+            <input class="caixa" type="tel">
+            <label class="label">Informações extras</label>
+            <textarea class="caixa" type="text"></textarea>
+            <label class="label1">Categoria</label>
+            <input placeholder="Tipo de evento" class="label1">
+            <h2>Privacidade</h2>    
+            <hr>
+            <small class="label">E-mail do administrador</small>
+            <small class="parenteses">(digite um email válido)</small>
+            <input class="caixa" type="email">
+            <small class="label">Senha de acesso para os participantes</small>
+            <small class="parenteses">(mínimo de 8 caracteres)</small>
+            <input class="caixa" type="password">
+            <input type= "checkbox">
+            <label>Evento privado</label>
+            <h2>Dia e hora</h2>    
+            <hr>
+            <div class="data">
+                <small class="label1">Data</small>
+                <input type="date">
+            </div>
+            <div class="das">
+                <small class="label1">Das</small>
+                <input class="caixa" type="time">
+            </div>
+            <div class="até">
+                <small class="label1">Até</small>
+                <input class="caixa" type="time">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
