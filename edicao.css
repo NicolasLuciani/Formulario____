@@ -1,24 +1,37 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
 .titulo {
     color: white;
-    position: relative;
-    top: -20px;          /* sobe 20px */
+    top: -20px;         
     left: 352px;
+    margin-left: 270px;
+    margin-right: 570px;
+    font-weight: 700px;
+    font-size: 36px;
+    line-height: 42px;
+
 }
 
 .textinho {
-    color: #42d3ff;
+    color: aqua;
     font-family: Arial;
-    padding-left: 352px;
-    padding-bottom: 100px;
+    left: 352px;
+    margin-left: 270px;
+    margin-right: 570px;
+    font-size: 20px;
+    padding-right: 1800px;
+
 }
 
 .cabecalho {
     background-color: black;
     padding: 55px;
+    padding-bottom: 100px;
     margin: -10px;
     width: 1440;
-    height: 368;
-    opacity: 1;
+    height: 208;
 
 }
 body {
@@ -28,16 +41,15 @@ body {
 
 .formulario {
     background-color: rgb(255, 255, 255);
-    width: 370px;
-    height: 730px;
+    width: 600px;
+    height: 1200px;
     top: 282px;
-    left: 351px;
-    opacity: 1;
+    left: 151px;
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
     padding: 64px;
-    margin-left: 380px;
-    margin-top: -40px;
+    margin-left: 270px;
+    margin-top: -70px;
 
 }
 
@@ -47,19 +59,21 @@ body {
 }
 
 .caixa {
-    width: 608;
-    height: 56;
+    border-color: #d9d9d9;
+    width: 608px;
+    height: 56px;
     top: 32px;
-    border-width: 1px;
-    opacity: 1;
-    border-radius: 8px;
-    background-color: #42d3ff;
+    border-width: 0.1px;
+    border-radius: 6px;
+    display: block;
 
 }
 .label {
     font-family: Arial;
+    display: inline-block;
+    padding-top: 10px;
     margin-top: 10px;
-    margin-bottom: 20px;
+    margin-bottom: 10px;
 
 }
 .label1 {
@@ -69,4 +83,58 @@ body {
 .data, .das, .até {
   display: inline-block;
   margin-right: 20px;
+}
+
+.caixa__, .data {
+    padding-top: 17px;
+    padding-bottom: 17px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 6px;
+    border-width: 1px;
+}
+
+.data_ {
+    color: #ffffff;
+    padding-top: 17px;
+    padding-bottom: 17px;
+    padding-left: 150px;
+    border-radius: 6px;
+    border-width: 1px;
+}
+
+.evento {
+    margin-top: 17px;
+    margin-bottom: 35px;
+}
+
+.botao {
+    background-color: #F0F0F4;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+    border-bottom-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+    padding: 50px;
+    padding-top: 70px;
+    padding-left: 67px;
+    padding-bottom: 80px;
+    display: block;
+    margin-top: 30px;
+    margin-left: -64.5px;
+    margin-right: -64.5px;
+
+}
+
+.butaoo {
+    font-size: 18px;
+    border-color: #04D361;
+    background-color: #04D361;
+    width: 608px;
+    height: 56px;
+    border-radius: 8px;
+    padding-top: 15px;
+    padding-right: 40px;
+    padding-bottom: 15px;
+    padding-left: 40px;
+
 }

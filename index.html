@@ -9,7 +9,7 @@
 <body>
     <div class="cabecalho">
         <h1 class="titulo">Crie e compartilhe seu evento.</h1>
-        <small class="textinho">O primeiro passo, é preencher esseformulário de inscrição.</small>
+        <small class="textinho">O primeiro passo, é preencher esse formulário de inscrição.</small>
     </div>
     <div class="formulario">
         <form>
@@ -36,23 +36,29 @@
             <small class="label">Senha de acesso para os participantes</small>
             <small class="parenteses">(mínimo de 8 caracteres)</small>
             <input class="caixa" type="password">
-            <input type= "checkbox">
-            <label>Evento privado</label>
+            <div class="evento">
+                <input type= "checkbox">
+                <label>Evento privado</label>
+            </div>
             <h2>Dia e hora</h2>    
             <hr>
             <div class="data">
                 <small class="label1">Data</small>
-                <input type="date">
+                <input class="data_" type="date">
             </div>
             <div class="das">
                 <small class="label1">Das</small>
-                <input class="caixa" type="time">
+                <input class="caixa__" type="time">
             </div>
             <div class="até">
                 <small class="label1">Até</small>
-                <input class="caixa" type="time">
+                <input class="caixa__" type="time">
+            </div>
+            <div class="botao">
+                <input type="submit" value="Salvar evento" class="butaoo">
             </div>
         </form>
     </div>
+    
 </body>
 </html>
